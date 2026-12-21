@@ -1,0 +1,38 @@
+header {
+  background-color: var(--background-blue);
+}
+
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 264px 98px;
+}
+
+.header__h1 {
+  font-weight: 900;
+  font-size: 36px;
+  line-height: 140%;
+  color: var(--color-text-white);
+  margin: 0;
+}
+
+.header__ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  padding: 0;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  margin: 0;
+}
+
+.header__li {
+  color: var(--color-text-white);
+  opacity: 80%;
+}
+
+.header__li:hover {
+  opacity: 100%;
+}

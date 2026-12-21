@@ -1,0 +1,57 @@
+footer {
+  background-color: #1a1d25;
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 123px;
+  padding: 80px 0 40px;
+}
+
+.credits {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__h1 {
+  padding-bottom: 8px;
+}
+
+.footer-text {
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 140%;
+  opacity: 50%;
+  max-width: 283px;
+  color: #ffffff80;
+}
+
+.footer-text-2 {
+  opacity: 70%;
+}
+
+.hr_footer {
+  color: var(--color-text-white);
+  margin-bottom: 32px;
+}
+
+.privacy {
+  display: flex;
+  justify-content: center;
+  gap: 837px;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 140%;
+  color: var(--color-text-white);
+  padding-bottom: 32px;
+}
+
+.privacy-text {
+  opacity: 70%;
+}
+
+.email {
+  color: #ffffff80;
+}

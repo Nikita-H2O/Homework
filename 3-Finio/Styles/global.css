@@ -1,0 +1,22 @@
+:root {
+  --background-blue: #357efe;
+  --color-text-white: #ffffff;
+  --color-text-gray: #4e5d7c80;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  box-sizing: border-box;
+  /* width: 100vw; */
+  margin: 0;
+  font-family: "Inter";
+}
+
+a {
+  text-decoration: none;
+}

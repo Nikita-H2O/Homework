@@ -1,15 +1,3 @@
-html {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-}
-
-body {
-  box-sizing: border-box;
-  width: 100vw;
-  margin: 0;
-}
-
 .herodiv {
   display: grid;
   grid-template-columns: repeat(1, 1fr);
@@ -50,6 +38,7 @@ body {
   gap: 24px;
   justify-content: center;
   grid-template-columns: repeat(auto-fit, minmax(369px, 369px));
+  margin-bottom: 80px;
 }
 
 .list__card {
@@ -192,7 +181,7 @@ body {
   margin: 0 0 16px;
 }
 
-hr {
+.hr_card {
   width: 100%;
   height: 1px;
   grid-column: auto / span 2;
@@ -208,4 +197,151 @@ hr {
 
 .number {
   margin-left: 16px;
+}
+
+.reklama {
+  background: var(--color-text-white);
+  position: relative;
+  overflow: hidden;
+  /* clip-path: polygon(0 0, 100% 0, 100% 78%, 0 100%); */
+}
+
+.reklama-polygon {
+  position: absolute;
+  inset: 0; /* растянут на всю секцию */
+  background-color: var(--background-blue);
+  z-index: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 65%, 0 100%);
+}
+
+.reklama-wrapper {
+  display: flex;
+  padding-left: 264px;
+  position: relative;
+  z-index: 1;
+}
+
+.reklama-wrapper_left {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.reklama-wrapper_left img {
+  max-width: 333px;
+  max-height: 85px;
+}
+
+.reklama-wrapper-2 {
+  display: flex;
+  gap: 64px;
+  justify-content: center;
+  margin: 80px 0;
+}
+
+.stat-wrapper {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  margin-bottom: 37.5px;
+}
+
+.stat-wrapper-2 {
+  gap: 64px;
+  margin-bottom: 80px;
+}
+
+.stat-wrapper-3 {
+  margin-bottom: 41.3px;
+  gap: 0;
+}
+
+.stat-wrapper-4 {
+  margin-bottom: 120px;
+}
+
+.stat-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 510px;
+  justify-content: center;
+}
+
+.stat-left-3 {
+  justify-content: start;
+  padding-top: 35px;
+  gap: 29px;
+}
+
+.stat-right-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 571px;
+  justify-content: center;
+}
+
+.stat-right-3 {
+  max-width: 566px;
+}
+
+.excel-finio {
+  background-color: var(--background-blue);
+}
+
+.excel-finio-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding-top: 120px;
+  align-items: center;
+  gap: 24px;
+}
+
+.sravnenie-wrapper {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding-bottom: 120px;
+}
+
+.excel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.finio {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.plus {
+  display: flex;
+  gap: 78px;
+  justify-content: center;
+  margin: 120px 0 80px;
+}
+
+.plus-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 394px;
+}
+
+.plus-wrapper-2 {
+  max-width: 403px;
+}
+
+.mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.otzivi {
+  margin-bottom: 40px;
 }

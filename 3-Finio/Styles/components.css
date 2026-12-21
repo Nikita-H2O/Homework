@@ -1,0 +1,147 @@
+.button {
+  font-family: "Inter";
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 140%;
+  text-align: center;
+  color: #357efe;
+  padding: 12px 32px;
+  border-radius: 34px;
+  border: none;
+}
+
+.reklama__p {
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 120%;
+  color: var(--color-text-white);
+  margin: 0;
+  width: 515px;
+}
+
+.reklama__button {
+  max-width: 345px;
+  max-height: 48px;
+}
+
+.reklama-container {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  min-width: 408px;
+  min-height: 64px;
+}
+
+.hr_reklama {
+  width: 1392px;
+  height: 1px;
+  opacity: 8%;
+  color: #4e5d7c14;
+  margin-bottom: 63px;
+  margin-top: 0;
+}
+
+.stat-h1 {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 120%;
+}
+
+.stat-text {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  color: var(--color-text-gray);
+}
+
+.hr_stat {
+  margin-bottom: 80px;
+}
+
+.hr_stat-2 {
+  margin-bottom: 45px;
+}
+
+.excel-finio__h1 {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 120%;
+  text-align: center;
+  color: var(--color-text-white);
+}
+
+.excel-finio__text {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  text-align: center;
+  color: var(--color-text-white);
+  opacity: 80%;
+  max-width: 1156px;
+  padding-bottom: 16px;
+}
+
+.excel-finio__button {
+  margin-bottom: 40px;
+}
+
+.sravnenie__h1 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  color: var(--color-text-white);
+}
+
+.sravnenie__text {
+  display: flex;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 140%;
+  color: var(--color-text-white);
+  opacity: 80%;
+}
+
+.plus__h1 {
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 120%;
+}
+
+.plus__text {
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 140%;
+  color: var(--color-text-gray);
+  opacity: 50%;
+  max-width: 365px;
+}
+
+.plus__img {
+  padding-bottom: 4px;
+}
+
+.mobile__h1 {
+  color: #000000;
+}
+
+.mobile__text {
+  max-width: none;
+  margin-bottom: 16px;
+}
+
+.mobile__img-1 {
+  margin-bottom: 120px;
+}
+
+.mobile__img-2 {
+  margin-bottom: 80px;
+}
+
+.otzivi__img {
+  margin-bottom: 50px;
+  justify-self: center;
+}
